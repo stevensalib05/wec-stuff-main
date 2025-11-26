@@ -9,18 +9,21 @@ submarine. If they go through too many hazards, submarine explodes.
 Lead these brave navigators and geologists through the hazards of the deep dark seafloor and make sure they make it home alive.
 
 ## Datasets
+These are the following datasets that we used. It may be expanded on in the future with no harm to the app.
 - cells.csv
 - hazards.csv
 - poi.csv
 - life.csv
 - resources.csv
+- corals.csv
 
 ## Installation and running
-1. clone into directory
-2. cd client/
-3. npm install
-4. cd ../server
-5. npm install
-6. cd ../client
-7. npm run dev
-8. http://localhost:5173
+1. Clone Into Directory ("git init -b main" -> "git clone https://github.com/WaterFlavoured/wec-stuff")
+2. Go into Client Directory ("cd client")
+3. Install Necessary NPMs ("npm install")
+4. Go to Server Directory ("cd ../server")
+5. Install Necessary NPMs ("npm install")
+6. Run the Backend ("npm start")
+7. Go into another git bash and open the Client Directory ("cd client")
+8. Run the Frontend ("npm run dev")
+9. Type the following into your browser: http://localhost:5173
